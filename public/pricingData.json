@@ -19,7 +19,7 @@
     "id": 1002,
     "title": "Standard Plan",
     "price": "$49/month",
-    "popular": "Most Popular",
+    "popular": true,
     "description": "A great choice for regular gym-goers who want unlimited access and extra perks.",
     "features": [
       "Unlimited gym access during open hours",

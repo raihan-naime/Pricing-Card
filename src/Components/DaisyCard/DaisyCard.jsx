@@ -1,16 +1,18 @@
 import React from "react";
 
 const DaisyCard = ({ pricing }) => {
-  const { title, price, features } = pricing;
+  const { title, price, features, popular } = pricing;
   return (
-    <div className="card bg-base-100 border shadow-sm">
+    <div className="card bg-base-100 shadow-sm">
       <div className="card-body">
-        <span className="badge badge-xs badge-warning">Most Popular</span>
+        {
+          popular && <span className="badge badge-xs badge-warning">Popular</span> 
+        }
         <div className="flex justify-between">
           <h2 className="text-3xl font-bold">{title}</h2>
           <span className="text-xl">{price}</span>
         </div>
-        <ul className="mt-6 flex flex-col gap-2 text-xs">
+        <ul className="mt-6 flex flex-1 flex-col gap-2 text-xs">
 
             {
                 features.map((feature, i) => <li key={i}>
